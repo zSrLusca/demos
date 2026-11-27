@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Sports Barbershop">
+  <!-- Redesenho da logo da Sports Barbershop (foto de perfil do Facebook sportsbarbershop2021). Fontes: Black Ops One + Montserrat. -->
+  <rect width="400" height="400" fill="#0b0b0c"/>
+  <g fill="#d9d9d9">
+    <polygon points="160.0,38.0 162.9,46.0 171.4,46.3 164.8,51.5 167.1,59.7 160.0,55.0 152.9,59.7 155.2,51.5 148.6,46.3 157.1,46.0"/><polygon points="200.0,29.0 203.2,37.6 212.4,38.0 205.2,43.7 207.6,52.5 200.0,47.5 192.4,52.5 194.8,43.7 187.6,38.0 196.8,37.6"/><polygon points="240.0,38.0 242.9,46.0 251.4,46.3 244.8,51.5 247.1,59.7 240.0,55.0 232.9,59.7 235.2,51.5 228.6,46.3 237.1,46.0"/>
+  </g>
+  <rect x="125" y="68" width="150" height="7" fill="#c8323c"/>
+  <rect x="125" y="78" width="150" height="7" fill="#2f5fa8"/>
+  <defs><clipPath id="sports-escudo"><polygon points="130,98 270,98 270,212 200,262 130,212"/></clipPath></defs>
+  <g fill="#cfcfcf">
+    <g transform="rotate(-28 152 262)"><polygon points="112,257 152,257 152,267 118,267"/><rect x="152" y="260" width="30" height="4" rx="2"/></g>
+    <g transform="rotate(28 248 262)"><polygon points="288,257 248,257 248,267 282,267"/><rect x="218" y="260" width="30" height="4" rx="2"/></g>
+  </g>
+  <g clip-path="url(#sports-escudo)">
+    <polygon points="130,98 270,98 270,212 200,262 130,212" fill="#cfcfcf"/>
+    <polygon points="150,118 264,118 264,186 168,140 150,122" fill="#0b0b0c"/>
+    <polygon points="136,174 232,218 204,240 136,209" fill="#0b0b0c"/>
+  </g>
+  <path d="M264 118V186M136 174V209" stroke="#0b0b0c" stroke-width="1.5"/>
+  <text x="200" y="330" text-anchor="middle" font-family="'Black Ops One', Impact, sans-serif" font-size="54" fill="#d9d9d9">SPORTS</text>
+  <text x="200" y="358" text-anchor="middle" font-family="Montserrat, 'Segoe UI', sans-serif" font-weight="600" font-size="16" letter-spacing="4" fill="#bdbdbd">BARBERSHOP</text>
+</svg>

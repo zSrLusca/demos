@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Hair Motta espaço de beleza">
+  <!-- Redesenho da logo do perfil do Facebook (fabricio.hairmotta), sem o gorro e os flocos de neve sazonais. Fontes: Great Vibes + Montserrat 400. -->
+  <rect width="400" height="400" fill="#1d1b1c"/>
+  <text x="200" y="205" text-anchor="middle" font-family="'Great Vibes', 'Brush Script MT', cursive" font-size="62" fill="#d8d4d2">Hair Motta</text>
+  <line x1="66" y1="243" x2="104" y2="243" stroke="#9e9895" stroke-width="1.2"/>
+  <line x1="296" y1="243" x2="334" y2="243" stroke="#9e9895" stroke-width="1.2"/>
+  <text x="200" y="248" text-anchor="middle" font-family="Montserrat, 'Segoe UI', sans-serif" font-weight="400" font-size="15" letter-spacing="2" fill="#bdb7b4">espaço de beleza</text>
+</svg>

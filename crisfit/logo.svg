@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Cris Fit Academia">
+  <!-- Redesenho da logo da Cris Fit: CRIS amarelo, atleta em contorno amarelo, FIT branco, ACADEMIA espaçado. Fonte: Montserrat. -->
+  <rect width="400" height="400" fill="#000000"/>
+  <text x="30" y="222" font-family="Montserrat, 'Arial Black', sans-serif" font-weight="800" font-size="68" letter-spacing="-2" fill="#f5d90a">CRIS</text>
+  <g fill="#ffffff">
+    <circle cx="232" cy="130" r="12"/>
+    <polygon points="212,148 252,148 244,200 220,200"/>
+    <circle cx="190" cy="128" r="8"/><circle cx="274" cy="128" r="8"/>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M214 152 L194 158 L190 132"/><path d="M250 152 L270 158 L274 132"/>
+    <path d="M224 200 L218 238 M240 200 L246 238"/>
+  </g>
+  <text x="262" y="222" font-family="Montserrat, 'Arial Black', sans-serif" font-weight="800" font-size="68" letter-spacing="-2" fill="#ffffff">FIT</text>
+  <text x="200" y="272" text-anchor="middle" font-family="Montserrat, 'Segoe UI', sans-serif" font-weight="600" font-size="22" letter-spacing="11" fill="#ffffff">ACADEMIA</text>
+</svg>

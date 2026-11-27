@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Dom Tomasine">
+  <!-- Redesenho da placa "DT" da foto de perfil do Facebook (domtomasine). Fonte: Kaushan Script. -->
+  <rect width="400" height="400" fill="#c9a37b"/>
+  <g stroke="#b48a60" fill="none">
+    <path d="M0 62c120-8 260 10 400-4" stroke-width="2.5" opacity=".5"/>
+    <path d="M0 118c90 4 230-6 400 3" stroke-width="1.2" opacity=".35"/>
+    <path d="M0 168c140 6 270-10 400 2" stroke-width="2" opacity=".45"/>
+    <path d="M0 232c110-10 280 8 400-6" stroke-width="3" opacity=".3"/>
+    <path d="M0 286c160 6 250-4 400 5" stroke-width="1.4" opacity=".5"/>
+    <path d="M0 338c150 8 260-6 400 4" stroke-width="2.2" opacity=".4"/>
+  </g>
+  <g stroke-width="12">
+    <path d="M-10 112 112 -10" stroke="#ffffff"/><path d="M-10 136 136 -10" stroke="#c62f44"/><path d="M-10 160 160 -10" stroke="#ffffff"/>
+    <path d="M410 288 288 410" stroke="#ffffff"/><path d="M410 264 264 410" stroke="#c62f44"/><path d="M410 240 240 410" stroke="#ffffff"/>
+  </g>
+  <text x="200" y="250" text-anchor="middle" font-family="'Kaushan Script', 'Brush Script MT', cursive" font-size="150" fill="#141414" transform="rotate(-4 200 200)" dx="-22">DT</text>
+</svg>

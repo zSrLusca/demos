@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="MMG Auto Mecânica">
+  <!-- Redesenho do emblema oval dourado da MMG (perfil do Instagram, foto com telefone e fundo por cima). Fontes: Archivo Black + Bungee. -->
+  <defs>
+    <linearGradient id="mmg-ouro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1cd5a"/><stop offset=".5" stop-color="#d4a12a"/><stop offset="1" stop-color="#a8761c"/></linearGradient>
+    <path id="mmg-arco" d="M60,206 A142,90 0 0,1 340,206"/>
+  </defs>
+  <rect width="400" height="400" fill="#111111"/>
+  <ellipse cx="200" cy="200" rx="182" ry="124" fill="#0b0b0b"/>
+  <ellipse cx="200" cy="200" rx="174" ry="116" fill="url(#mmg-ouro)"/>
+  <ellipse cx="200" cy="214" rx="124" ry="68" fill="#111111"/>
+  <ellipse cx="200" cy="214" rx="124" ry="68" fill="none" stroke="#0b0b0b" stroke-width="4"/>
+  <text font-family="'Archivo Black', 'Arial Black', sans-serif" font-size="30" fill="#111111" text-anchor="middle"><textPath href="#mmg-arco" startOffset="50%">AUTO MECÂNICA</textPath></text>
+  <g fill="#e8731c"><path transform="translate(-12 0)" d="M96 240c10-10 8-26 18-34 0 12 10 16 6 30-4 8-14 10-24 4z"/><path transform="translate(8 0)" d="M290 236c12-6 12-22 22-28-2 12 6 18 0 30-6 6-16 6-22-2z"/></g>
+  <text x="200" y="244" text-anchor="middle" font-family="Bungee, Impact, sans-serif" font-size="70" fill="url(#mmg-ouro)" stroke="#0b0b0b" stroke-width="2" transform="skewX(-8) translate(30 0)">MMG</text>
+  <circle cx="44" cy="200" r="5" fill="#111111"/><circle cx="356" cy="200" r="5" fill="#111111"/>
+</svg>

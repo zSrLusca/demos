@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="MADA Beauty">
+  <!-- Redesenho da logo da MADA: letras geométricas finas brancas sobre grafite, A sem travessão. -->
+  <rect width="400" height="400" fill="#262626"/>
+  <g fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter" transform="translate(200 200) scale(1.25) translate(-197.5 -200)">
+    <path d="M84 230 V172 L107 206 L130 172 V230"/>
+    <path d="M146 230 L170 172 L194 230"/>
+    <path d="M210 172 H226 A29 29 0 0 1 226 230 H210 Z"/>
+    <path d="M261 230 L285 172 L309 230"/>
+  </g>
+</svg>

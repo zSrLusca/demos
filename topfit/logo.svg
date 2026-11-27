@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Top Fitness">
+  <!-- Redesenho da logo da Top Fitness: TOP e FITNESS em serifa grossa laranja e corredor em silhueta. Fonte: Alfa Slab One. -->
+  <rect width="400" height="400" fill="#000000"/>
+  <text x="52" y="212" font-family="'Alfa Slab One', Rockwell, serif" font-size="96" fill="#f2a33a">TOP</text>
+  <line x1="56" y1="228" x2="244" y2="228" stroke="#f2a33a" stroke-width="4"/>
+  <text x="62" y="280" font-family="'Alfa Slab One', Rockwell, serif" font-size="42" fill="#f2a33a">FITNESS</text>
+  <g stroke="#f2a33a" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(18 0)">
+    <circle cx="318" cy="124" r="15" fill="#f2a33a" stroke="none"/>
+    <path d="M308 148 L292 200" stroke-width="20"/>
+    <path d="M304 160 L326 180 L342 166" stroke-width="11"/>
+    <path d="M304 160 L282 172 L268 158" stroke-width="11"/>
+    <path d="M292 200 L316 226 L306 262" stroke-width="13"/>
+    <path d="M292 200 L270 232 L246 236" stroke-width="13"/>
+  </g>
+</svg>

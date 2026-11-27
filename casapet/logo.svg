@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Casa do Pet Banho e Tosa">
+  <!-- Redesenho do selo da Casa do Pet (foto de perfil do Facebook casadopetsbanhoetosa). Fonte: Cinzel. -->
+  <defs><path id="casapet-arco" d="M200,200 m-148,0 a148,148 0 1,1 296,0 a148,148 0 1,1 -296,0"/></defs>
+  <circle cx="200" cy="200" r="186" fill="#ffffff"/>
+  <circle cx="200" cy="200" r="178" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+  <circle cx="200" cy="200" r="132" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text font-family="Cinzel, Georgia, serif" font-weight="600" font-size="23" fill="#1a1a1a"><textPath href="#casapet-arco" textLength="920" lengthAdjust="spacing">CASA DO PET • BANHO E TOSA • CASA DO PET • BANHO E TOSA •</textPath></text>
+  <g fill="none" stroke="#555" stroke-width="2"><path d="M104 160 C96 200 98 240 110 270"/><path d="M296 160 C304 200 302 240 290 270"/></g>
+  <g fill="#555"><ellipse cx="98" cy="170" rx="9" ry="4" transform="rotate(35 98 170)"/><ellipse cx="108" cy="188" rx="9" ry="4" transform="rotate(-35 108 188)"/><ellipse cx="98" cy="206" rx="9" ry="4" transform="rotate(35 98 206)"/><ellipse cx="108" cy="224" rx="9" ry="4" transform="rotate(-35 108 224)"/><ellipse cx="98" cy="242" rx="9" ry="4" transform="rotate(35 98 242)"/><ellipse cx="108" cy="260" rx="9" ry="4" transform="rotate(-35 108 260)"/><ellipse cx="302" cy="170" rx="9" ry="4" transform="rotate(-35 302 170)"/><ellipse cx="292" cy="188" rx="9" ry="4" transform="rotate(35 292 188)"/><ellipse cx="302" cy="206" rx="9" ry="4" transform="rotate(-35 302 206)"/><ellipse cx="292" cy="224" rx="9" ry="4" transform="rotate(35 292 224)"/><ellipse cx="302" cy="242" rx="9" ry="4" transform="rotate(-35 302 242)"/><ellipse cx="292" cy="260" rx="9" ry="4" transform="rotate(35 292 260)"/></g>
+  <path d="M120 178 200 108 280 178" fill="none" stroke="#1a1a1a" stroke-width="16" stroke-linejoin="miter"/>
+  <path d="M136 170 200 116 264 170 V285 H136 Z" fill="#1a1a1a"/>
+  <g fill="#ffffff" transform="translate(200 142) scale(.85)"><rect x="-14" y="-3" width="28" height="6" rx="3"/><circle cx="-14" cy="-4" r="4"/><circle cx="-14" cy="4" r="4"/><circle cx="14" cy="-4" r="4"/><circle cx="14" cy="4" r="4"/></g>
+  <path d="M160 285 V222 a40 40 0 0 1 80 0 V285 Z" fill="#d6d6d6"/>
+  <g fill="#1a1a1a">
+    <ellipse cx="190" cy="228" rx="17" ry="15"/>
+    <rect x="201" y="225" width="17" height="14" rx="5"/>
+    <path d="M182 238 C176 248 168 262 166 285 H206 V256 C206 248 202 242 198 240 Z"/>
+  </g>
+  <g fill="#d6d6d6"><ellipse cx="178" cy="234" rx="5.5" ry="11" transform="rotate(12 178 234)"/></g>
+  <g fill="#1a1a1a"><circle cx="218" cy="231" r="3.2"/></g>
+  <g fill="#1a1a1a" stroke="#ffffff" stroke-width="2.5">
+    <path d="M208 285 C206 270 210 260 216 255 L214 242 L222 249 L230 249 L238 242 L236 255 C242 260 244 270 242 285 Z"/>
+  </g>
+</svg>
