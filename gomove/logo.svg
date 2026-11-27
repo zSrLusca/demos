@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Go Move Fisioterapia e Pilates">
+  <!-- Redesenho da logo da Go Move: G e MOVE pretos, o O formado por um anel verde com cabeça e coluna. Fonte: Montserrat 800. -->
+  <rect width="400" height="400" fill="#ffffff"/>
+  <text x="197" y="232" text-anchor="end" font-family="Montserrat, 'Arial Black', sans-serif" font-weight="800" font-size="128" fill="#141414">G</text>
+  <circle cx="255" cy="190" r="40" fill="none" stroke="#3a9b3a" stroke-width="15"/>
+  <circle cx="261" cy="128" r="15" fill="#3a9b3a"/>
+  <g fill="#141414"><circle cx="247" cy="162" r="3.4"/><circle cx="245" cy="172" r="3.4"/><circle cx="245" cy="182" r="3.4"/><circle cx="246" cy="192" r="3.4"/><circle cx="248" cy="202" r="3.4"/><circle cx="251" cy="212" r="3.4"/><circle cx="255" cy="221" r="3.4"/></g>
+  <text x="200" y="316" text-anchor="middle" font-family="Montserrat, 'Arial Black', sans-serif" font-weight="800" font-size="78" letter-spacing="-1" fill="#141414">MOVE</text>
+</svg>

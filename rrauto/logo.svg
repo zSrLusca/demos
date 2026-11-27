@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="RR Auto Center">
+  <!-- Redesenho da logo da RR Auto Center: asas brancas, RR vermelho ao centro e AUTO CENTER. Fonte: Russo One. -->
+  <rect width="400" height="400" fill="#000000"/>
+  <g fill="#ffffff" stroke="#000000" stroke-width="3" paint-order="stroke"><path d="M178 200 C150 160 100 128 36 120 C40 132 56 140 80 160 108 176 C134 190 158 200 178 210 Z"/><path d="M178 208 C146 190 108 176 58 176 C80 192 104 204 130 212 C150 216 166 216 178 216 Z"/><path d="M178 214 C152 210 122 206 84 214 C104 224 130 230 178 222 Z"/><path d="M178 220 C158 224 136 232 112 246 C140 246 160 240 178 228 Z"/></g>
+  <g fill="#ffffff" stroke="#000000" stroke-width="3" paint-order="stroke" transform="translate(400 0) scale(-1 1)"><path d="M178 200 C150 160 100 128 36 120 C40 132 56 140 80 160 108 176 C134 190 158 200 178 210 Z"/><path d="M178 208 C146 190 108 176 58 176 C80 192 104 204 130 212 C150 216 166 216 178 216 Z"/><path d="M178 214 C152 210 122 206 84 214 C104 224 130 230 178 222 Z"/><path d="M178 220 C158 224 136 232 112 246 C140 246 160 240 178 228 Z"/></g>
+  <circle cx="200" cy="212" r="36" fill="#000000"/>
+  <circle cx="200" cy="212" r="38" fill="none" stroke="#d0202a" stroke-width="5"/>
+  <rect x="164" y="206" width="72" height="12" fill="#000000"/>
+  <text x="200" y="232" text-anchor="middle" font-family="'Russo One', Impact, sans-serif" font-size="58" letter-spacing="-6" fill="#d0202a" stroke="#000000" stroke-width="2.5" paint-order="stroke">RR</text>
+  <text x="200" y="286" text-anchor="middle" font-family="'Russo One', Impact, sans-serif" font-size="19" letter-spacing="4" fill="#d0202a">AUTO CENTER</text>
+</svg>

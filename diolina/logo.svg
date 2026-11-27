@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Diolina Nails">
+  <!-- Redesenho do letreiro rosa "Diolina Nails" que aparece na foto de perfil. Fonte: Great Vibes. -->
+  <defs><filter id="diolina-brilho" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="400" height="400" fill="#1a1416"/>
+  <g filter="url(#diolina-brilho)" fill="#f5b3cc">
+    <text x="196" y="210" text-anchor="middle" font-family="'Great Vibes', 'Brush Script MT', cursive" font-size="92">Diolina</text>
+    <text x="268" y="268" text-anchor="middle" font-family="'Great Vibes', 'Brush Script MT', cursive" font-size="58">Nails</text>
+  </g>
+</svg>

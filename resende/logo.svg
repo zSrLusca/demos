@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="João Resende Assessoria Contábil">
+  <!-- Redesenho da logo de João Resende Assessoria Contábil: monograma JR e nome em dourado sobre preto. Fontes: Cinzel + Montserrat. -->
+  <rect width="400" height="400" fill="#0d0d0f"/>
+  <text x="96" y="226" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-weight="400" font-size="74" fill="#c9a45c" letter-spacing="-14">JR</text>
+  <line x1="138" y1="168" x2="138" y2="236" stroke="#c9a45c" stroke-width="2"/>
+  <text x="152" y="208" font-family="Cinzel, Georgia, serif" font-weight="400" font-size="25" letter-spacing="1.5" fill="#c9a45c">JOÃO RESENDE</text>
+  <text x="154" y="232" font-family="Montserrat, 'Segoe UI', sans-serif" font-weight="400" font-size="10.5" letter-spacing="3.6" fill="#c9a45c">ASSESSORIA CONTÁBIL</text>
+</svg>
